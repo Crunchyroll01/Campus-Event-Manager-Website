@@ -10,7 +10,7 @@
     <header>
         <nav>
         <ul id="navlist">
-            <a href="index.html"><img src="Images/building-columns-solid.webp" alt="image of a university's pillars for the home page icon" id="home-btn"></a>
+            <li><a href="index.html"><img src="Images/building-columns-solid.webp" alt="image of a university's pillars for the home page icon" id="home-btn"></a></li>
             <li><a href="Events.html">Current Events</a></li>
             <li><a href="Create-Event.html">Create an Event</a></li>
         </ul>
@@ -22,8 +22,22 @@
             <H1>Current Events</H1>
             <H4>View all current events at your local college campus.</H4>
         </div>
+        <div id="search-container">
+            <input type="text" id="search-input" placeholder="Search events..." style="padding: 8px; width: 250px; border-radius: 4px; border: 1px solid #ccc;">
+            <button id="search-button" style="padding: 8px 12px; margin-left: 8px; background-color: #3f6e8d; color: white; border: none; cursor: pointer; border-radius: 4px;">Search</button>
+        </div>
+        <div id="filter-container" style="margin-top: 20px;">
+            <label for="filter-select">Filter by:</label>
+            <select id="filter-select" style="padding: 8px; border-radius: 4px; border: 1px solid #ccc; margin-left: 8px;">
+                <option value="">All</option>
+                <option value="EventName">Event Name</option>
+                <option value="HostName">Host Name</option>
+                <option value="EventTime">Time</option>
+                <option value="EventLocation">Location</option>
+            </select>
+        </div>
         <div id="events-container">
-
+        <div id="pagination-controls" style="display: flex; gap: 10px; align-items: center; margin-top: 20px;"></div>
         </div>
     </div>
 
@@ -31,6 +45,7 @@
         <div style="background: #2b2b2b; padding: 25px; border-radius: 8px; width: 320px; border: 1px solid #725e5e; color: #fff;">
             <h3 id="modal-event-title" style="margin-top: 0;">RSVP for Event</h3>
             <input type="hidden" id="modal-event-id">
+            <br>
             
             <label>Your Name:</label><br>
             <input type="text" id="modal-user-name" style="width: 100%; padding: 8px; margin: 8px 0 15px 0; box-sizing: border-box;" required><br>
